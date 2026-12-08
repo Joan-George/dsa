@@ -16,7 +16,7 @@ class Solution(object):
                 cur_sum = 0
             cur_sum += n
             max_sum = max(cur_sum, max_sum)
-            print(cur_sum, max_sum)
+            # print(cur_sum, max_sum)
 
         return max_sum
 

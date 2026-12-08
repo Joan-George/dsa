@@ -30,6 +30,7 @@ class Solution(object):
         prefix = ""
         for i in range(len(strs[0])):
             prefix = strs[0][: i + 1]
+            print(prefix, i)
             for j in strs:
                 try:
                     if prefix == j[: i + 1]:
